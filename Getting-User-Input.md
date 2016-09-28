@@ -1,4 +1,14 @@
 ```java
+import java.util.Scanner;
+ 
+public class UserInput {
+public static void main (String[] args) {
+
+// create a scanner
+Scanner keyboard = new Scanner(System.in);
+```
+
+```java
     import java.util.Scanner;
     
     public class UserInput {
