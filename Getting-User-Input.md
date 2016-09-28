@@ -2,6 +2,7 @@
 import java.util.Scanner;
 
 public class UserInput {
+
   public static void main (String[] args) {
 
   // create a scanner
@@ -17,7 +18,7 @@ public class UserInput {
 
   // ask for a string and assign it to z
   System.out.print("Enter a string: ");
-  String s = keyboard.nextLine();
+  String s = keyboard.next();
 
   }
 }
