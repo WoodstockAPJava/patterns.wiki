@@ -1,5 +1,3 @@
-# Getting User Input
-
 '''java
     import java.util.Scanner;
     
